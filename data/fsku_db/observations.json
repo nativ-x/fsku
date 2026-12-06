@@ -35,13 +35,13 @@
     "form_factor": "SXM5",
     "interconnect": "NVLink 4 (900 GB/s)",
     "topology": "HGX 8x Clustered (3.2 Tbps InfiniBand)",
-    "recorded_at": "2026-12-05T02:09:17.881109+00:00",
+    "recorded_at": "2026-08-25",
     "snapshot_id": null,
     "metadata": {
       "armSkuName": "Standard_ND96isr_H100_v5"
     },
     "tier": "Hyperscaler",
-    "provenance": "live"
+    "provenance": "fallback"
   },
   {
     "id": "obs_azure_a100_pcie_eastus",
@@ -58,7 +58,7 @@
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.881109+00:00",
+    "recorded_at": "2026-12-06T01:20:15.024087+00:00",
     "snapshot_id": null,
     "metadata": {
       "armSkuName": "Standard_NC48ads_A100_v4"
@@ -420,7 +420,7 @@
     "form_factor": "SXM5",
     "interconnect": "NVLink / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H100 80GB HBM3",
@@ -444,7 +444,7 @@
     "form_factor": "SXM5",
     "interconnect": "NVLink / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H100 80GB HBM3",
@@ -468,7 +468,7 @@
     "form_factor": "PCIe Gen5",
     "interconnect": "PCIe Bus (64 GB/s)",
     "topology": "Standard PCIe Server",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H100 PCIe",
@@ -492,7 +492,7 @@
     "form_factor": "NVL Dual",
     "interconnect": "NVLink (600 GB/s)",
     "topology": "Dual-GPU Inference Module",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H100 NVL",
@@ -516,7 +516,7 @@
     "form_factor": "NVL Dual",
     "interconnect": "NVLink (600 GB/s)",
     "topology": "Dual-GPU Inference Module",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H100 NVL",
@@ -540,7 +540,7 @@
     "form_factor": "SXM5",
     "interconnect": "NVLink / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H200",
@@ -564,7 +564,7 @@
     "form_factor": "SXM5",
     "interconnect": "NVLink / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H200",
@@ -588,7 +588,7 @@
     "form_factor": "SXM6",
     "interconnect": "NVLink 5 / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA B200",
@@ -612,7 +612,7 @@
     "form_factor": "SXM6",
     "interconnect": "NVLink 5 / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA B200",
@@ -636,7 +636,7 @@
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "Standard PCIe Server",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA A100 80GB PCIe",
@@ -660,7 +660,7 @@
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "Standard PCIe Server",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA A100 80GB PCIe",
@@ -684,7 +684,7 @@
     "form_factor": "SXM4",
     "interconnect": "NVLink / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA A100-SXM4-80GB",
@@ -708,7 +708,7 @@
     "form_factor": "SXM4",
     "interconnect": "NVLink / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA A100-SXM4-80GB",
@@ -732,7 +732,7 @@
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "Enterprise Inference Server",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA L40S",
@@ -756,7 +756,7 @@
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "Enterprise Inference Server",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA L40S",
@@ -780,7 +780,7 @@
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "Workstation / Bare Metal",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA GeForce RTX 4090",
@@ -804,7 +804,7 @@
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "Workstation / Bare Metal",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA GeForce RTX 4090",
@@ -841,24 +841,24 @@
     "basis": "On-demand",
     "tier": "Community",
     "gpuCount": 1,
-    "total": 0.5259,
-    "perGpu": 0.5259,
+    "total": 0.4159,
+    "perGpu": 0.4159,
     "vram": 24,
     "source": "vast",
     "region": "Global",
     "form_factor": "PCIe Gen4",
     "interconnect": "PCIe Bus (32 GB/s)",
     "topology": "Workstation / Bare Metal",
-    "recorded_at": "2026-12-05T02:09:17.929738+00:00",
+    "recorded_at": "2026-12-06T01:20:15.073324+00:00",
     "snapshot_id": null,
     "metadata": {
       "vast_gpu_name": "RTX 4090",
       "n": 6,
-      "n_verified": 4,
-      "median": 0.5259,
-      "p10": 0.4374,
-      "p90": 0.67,
-      "min": 0.4326,
+      "n_verified": 5,
+      "median": 0.4159,
+      "p10": 0.3393,
+      "p90": 0.5393,
+      "min": 0.317,
       "gpus_per_offer": [
         1,
         2,
@@ -1303,7 +1303,7 @@
     "form_factor": "PCIe Gen5",
     "interconnect": "PCIe Bus (64 GB/s)",
     "topology": "Standard PCIe Server",
-    "recorded_at": "2026-12-05T02:09:17.923772+00:00",
+    "recorded_at": "2026-12-06T01:20:15.067277+00:00",
     "snapshot_id": null,
     "metadata": {
       "runpodId": "NVIDIA H100 PCIe",
@@ -1319,24 +1319,88 @@
     "basis": "On-demand",
     "tier": "Community",
     "gpuCount": 1,
-    "total": 4.8048,
-    "perGpu": 4.8048,
+    "total": 4.3441,
+    "perGpu": 4.3441,
     "vram": 141,
     "source": "vast",
     "region": "Global",
     "form_factor": "SXM5",
     "interconnect": "NVLink / Sliced",
     "topology": "1x Standalone Pod",
-    "recorded_at": "2026-12-05T02:09:17.929738+00:00",
+    "recorded_at": "2026-12-06T01:20:15.073324+00:00",
     "snapshot_id": null,
     "metadata": {
       "vast_gpu_name": "H200",
+      "n": 2,
+      "n_verified": 2,
+      "median": 4.3441,
+      "p10": 3.9755,
+      "p90": 4.7127,
+      "min": 3.8833,
+      "gpus_per_offer": [
+        1
+      ]
+    },
+    "provenance": "live"
+  },
+  {
+    "id": "obs_vast_a100_pcie",
+    "provider": "Vast.ai",
+    "gpu": "A100 PCIe",
+    "instance": "marketplace median ask",
+    "basis": "On-demand",
+    "tier": "Community",
+    "gpuCount": 1,
+    "total": 0.8689,
+    "perGpu": 0.8689,
+    "vram": 80,
+    "source": "vast",
+    "region": "Global",
+    "form_factor": "PCIe Gen4",
+    "interconnect": "PCIe Bus (32 GB/s)",
+    "topology": "Standard PCIe Server",
+    "recorded_at": "2026-12-06T01:20:15.073324+00:00",
+    "snapshot_id": null,
+    "metadata": {
+      "vast_gpu_name": "A100 PCIE",
       "n": 1,
       "n_verified": 1,
-      "median": 4.8048,
-      "p10": 4.8048,
-      "p90": 4.8048,
-      "min": 4.8048,
+      "median": 0.8689,
+      "p10": 0.8689,
+      "p90": 0.8689,
+      "min": 0.8689,
+      "gpus_per_offer": [
+        1
+      ]
+    },
+    "provenance": "live"
+  },
+  {
+    "id": "obs_vast_b200_sxm_1x",
+    "provider": "Vast.ai",
+    "gpu": "B200 SXM (1x)",
+    "instance": "marketplace median ask",
+    "basis": "On-demand",
+    "tier": "Community",
+    "gpuCount": 1,
+    "total": 7.5021,
+    "perGpu": 7.5021,
+    "vram": 180,
+    "source": "vast",
+    "region": "Global",
+    "form_factor": "SXM6",
+    "interconnect": "NVLink 5 / Sliced",
+    "topology": "1x Standalone Pod",
+    "recorded_at": "2026-12-06T01:20:15.073324+00:00",
+    "snapshot_id": null,
+    "metadata": {
+      "vast_gpu_name": "B200",
+      "n": 1,
+      "n_verified": 1,
+      "median": 7.5021,
+      "p10": 7.5021,
+      "p90": 7.5021,
+      "min": 7.5021,
       "gpus_per_offer": [
         1
       ]
