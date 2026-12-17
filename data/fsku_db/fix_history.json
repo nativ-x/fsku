@@ -15643,39 +15643,36 @@
     "id": "fix_2026-12-17_h100",
     "date": "2026-12-17",
     "family": "H100",
-    "settled_at": "2026-12-17T01:12:35.587783+00:00",
-    "neocloud": 3.92,
-    "neocloud_n": 10,
+    "settled_at": "2026-12-17T23:15:24.442111+00:00",
+    "neocloud": 3.99,
+    "neocloud_n": 9,
     "neocloud_providers": [
       "CoreWeave",
       "Lambda Labs",
       "Nebius",
       "RunPod",
-      "Together AI",
-      "Vast.ai"
+      "Together AI"
     ],
     "hyperscaler": 12.29,
     "hyperscaler_n": 3,
-    "standardized": 2.7793,
-    "standardized_n": 6,
+    "standardized": 2.69,
+    "standardized_n": 5,
     "standardized_ids": [
       "obs_nebius_h100_sxm_hgx_8x_spot",
       "obs_cw_h100_sxm_hgx_8x_spot",
       "obs_runpod_h100_sxm_1x_community",
-      "obs_vast_h100_sxm_1x",
       "obs_together_h100_sxm_hgx_8x_reserved",
       "obs_lambda_h100_sxm_hgx_8x_8x_h100_sxm"
     ],
-    "as_of": "2026-12-17T01:12:35.621332+00:00",
-    "snapshot_id": "snap_20261217_011243_48e1d0",
-    "checksum": "48e1d0e0b9ae4126",
+    "as_of": "2026-12-17T23:15:24.476022+00:00",
+    "snapshot_id": "snap_20261217_231525_cf1d12",
+    "checksum": "cf1d1200d6515add",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
         "obs_nebius_h100_sxm_hgx_8x_spot",
         "obs_cw_h100_sxm_hgx_8x_spot",
         "obs_runpod_h100_sxm_1x_community",
-        "obs_vast_h100_sxm_1x",
         "obs_nebius_h100_sxm_hgx_8x_on-demand",
         "obs_lambda_h100_sxm_hgx_8x_8x_h100_sxm",
         "obs_together_h100_sxm_hgx_8x_on-demand",
@@ -15691,7 +15688,7 @@
     },
     "method": "listed-price; SXM/OAM rows, both topologies, per-GPU; spot bases only; segmented by seller tier; 10/90 winsorized median; unweighted",
     "sync_status": "partial",
-    "sync_live": 26,
+    "sync_live": 23,
     "sync_fallback": 2,
     "sync_catalog": 36
   },
@@ -15699,8 +15696,8 @@
     "id": "fix_2026-12-17_h200",
     "date": "2026-12-17",
     "family": "H200",
-    "settled_at": "2026-12-17T01:12:35.587783+00:00",
-    "neocloud": 4.5866,
+    "settled_at": "2026-12-17T23:15:24.442111+00:00",
+    "neocloud": 4.3556,
     "neocloud_n": 8,
     "neocloud_providers": [
       "CoreWeave",
@@ -15720,17 +15717,17 @@
       "obs_vast_h200_sxm_1x",
       "obs_together_h200_sxm_hgx_8x_reserved"
     ],
-    "as_of": "2026-12-17T01:12:35.621332+00:00",
-    "snapshot_id": "snap_20261217_011243_48e1d0",
-    "checksum": "48e1d0e0b9ae4126",
+    "as_of": "2026-12-17T23:15:24.480875+00:00",
+    "snapshot_id": "snap_20261217_231525_cf1d12",
+    "checksum": "cf1d1200d6515add",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
         "obs_nebius_h200_sxm_hgx_8x_spot",
         "obs_cw_h200_sxm_hgx_8x_spot",
         "obs_runpod_h200_sxm_1x_community",
-        "obs_nebius_h200_sxm_hgx_8x_on-demand",
         "obs_vast_h200_sxm_1x",
+        "obs_nebius_h200_sxm_hgx_8x_on-demand",
         "obs_runpod_h200_sxm_1x_secure",
         "obs_together_h200_sxm_hgx_8x_on-demand",
         "obs_cw_h200_sxm_hgx_8x_on-demand"
@@ -15742,7 +15739,7 @@
     },
     "method": "listed-price; SXM/OAM rows, both topologies, per-GPU; spot bases only; segmented by seller tier; 10/90 winsorized median; unweighted",
     "sync_status": "partial",
-    "sync_live": 26,
+    "sync_live": 23,
     "sync_fallback": 2,
     "sync_catalog": 36
   },
@@ -15750,7 +15747,7 @@
     "id": "fix_2026-12-17_b200",
     "date": "2026-12-17",
     "family": "B200",
-    "settled_at": "2026-12-17T01:12:35.587783+00:00",
+    "settled_at": "2026-12-17T23:15:24.442111+00:00",
     "neocloud": 7.07,
     "neocloud_n": 10,
     "neocloud_providers": [
@@ -15773,9 +15770,9 @@
       "obs_vast_b200_sxm_1x",
       "obs_together_b200_sxm_hgx_8x_reserved"
     ],
-    "as_of": "2026-12-17T01:12:35.621332+00:00",
-    "snapshot_id": "snap_20261217_011243_48e1d0",
-    "checksum": "48e1d0e0b9ae4126",
+    "as_of": "2026-12-17T23:15:24.480875+00:00",
+    "snapshot_id": "snap_20261217_231525_cf1d12",
+    "checksum": "cf1d1200d6515add",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
@@ -15794,7 +15791,7 @@
     },
     "method": "listed-price; SXM/OAM rows, both topologies, per-GPU; spot bases only; segmented by seller tier; 10/90 winsorized median; unweighted",
     "sync_status": "partial",
-    "sync_live": 26,
+    "sync_live": 23,
     "sync_fallback": 2,
     "sync_catalog": 36
   },
@@ -15802,7 +15799,7 @@
     "id": "fix_2026-12-17_a100",
     "date": "2026-12-17",
     "family": "A100",
-    "settled_at": "2026-12-17T01:12:35.587783+00:00",
+    "settled_at": "2026-12-17T23:15:24.442111+00:00",
     "neocloud": 2.19,
     "neocloud_n": 5,
     "neocloud_providers": [
@@ -15819,9 +15816,9 @@
       "obs_runpod_a100_sxm_1x_community",
       "obs_lambda_a100_sxm_hgx_8x_8x_a100_sxm4_80gb"
     ],
-    "as_of": "2026-12-17T01:12:35.617439+00:00",
-    "snapshot_id": "snap_20261217_011243_48e1d0",
-    "checksum": "48e1d0e0b9ae4126",
+    "as_of": "2026-12-17T23:15:24.476022+00:00",
+    "snapshot_id": "snap_20261217_231525_cf1d12",
+    "checksum": "cf1d1200d6515add",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
@@ -15837,7 +15834,7 @@
     },
     "method": "listed-price; SXM/OAM rows, both topologies, per-GPU; spot bases only; segmented by seller tier; 10/90 winsorized median; unweighted",
     "sync_status": "partial",
-    "sync_live": 26,
+    "sync_live": 23,
     "sync_fallback": 2,
     "sync_catalog": 36
   }
