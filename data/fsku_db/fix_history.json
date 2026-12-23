@@ -16638,33 +16638,36 @@
     "id": "fix_2026-12-23_h100",
     "date": "2026-12-23",
     "family": "H100",
-    "settled_at": "2026-12-23T00:03:25.903745+00:00",
-    "neocloud": 3.99,
-    "neocloud_n": 9,
+    "settled_at": "2026-12-23T23:54:40.793469+00:00",
+    "neocloud": 3.92,
+    "neocloud_n": 10,
     "neocloud_providers": [
       "CoreWeave",
       "Lambda Labs",
       "Nebius",
       "RunPod",
-      "Together AI"
+      "Together AI",
+      "Vast.ai"
     ],
     "hyperscaler": 12.29,
     "hyperscaler_n": 3,
-    "standardized": 2.69,
-    "standardized_n": 5,
+    "standardized": 2.5769,
+    "standardized_n": 6,
     "standardized_ids": [
+      "obs_vast_h100_sxm_1x",
       "obs_nebius_h100_sxm_hgx_8x_spot",
       "obs_cw_h100_sxm_hgx_8x_spot",
       "obs_runpod_h100_sxm_1x_community",
       "obs_together_h100_sxm_hgx_8x_reserved",
       "obs_lambda_h100_sxm_hgx_8x_8x_h100_sxm"
     ],
-    "as_of": "2026-12-23T00:03:25.946775+00:00",
-    "snapshot_id": "snap_20261223_000329_924d2c",
-    "checksum": "924d2c8457124797",
+    "as_of": "2026-12-23T23:54:40.832627+00:00",
+    "snapshot_id": "snap_20261223_235441_d08694",
+    "checksum": "d08694fe4ee1250f",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
+        "obs_vast_h100_sxm_1x",
         "obs_nebius_h100_sxm_hgx_8x_spot",
         "obs_cw_h100_sxm_hgx_8x_spot",
         "obs_runpod_h100_sxm_1x_community",
@@ -16691,7 +16694,7 @@
     "id": "fix_2026-12-23_h200",
     "date": "2026-12-23",
     "family": "H200",
-    "settled_at": "2026-12-23T00:03:25.903745+00:00",
+    "settled_at": "2026-12-23T23:54:40.793469+00:00",
     "neocloud": 4.3563,
     "neocloud_n": 8,
     "neocloud_providers": [
@@ -16712,9 +16715,9 @@
       "obs_vast_h200_sxm_1x",
       "obs_together_h200_sxm_hgx_8x_reserved"
     ],
-    "as_of": "2026-12-23T00:03:25.952796+00:00",
-    "snapshot_id": "snap_20261223_000329_924d2c",
-    "checksum": "924d2c8457124797",
+    "as_of": "2026-12-23T23:54:40.832627+00:00",
+    "snapshot_id": "snap_20261223_235441_d08694",
+    "checksum": "d08694fe4ee1250f",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
@@ -16742,7 +16745,7 @@
     "id": "fix_2026-12-23_b200",
     "date": "2026-12-23",
     "family": "B200",
-    "settled_at": "2026-12-23T00:03:25.903745+00:00",
+    "settled_at": "2026-12-23T23:54:40.793469+00:00",
     "neocloud": 7.07,
     "neocloud_n": 10,
     "neocloud_providers": [
@@ -16765,9 +16768,9 @@
       "obs_vast_b200_sxm_1x",
       "obs_together_b200_sxm_hgx_8x_reserved"
     ],
-    "as_of": "2026-12-23T00:03:25.952796+00:00",
-    "snapshot_id": "snap_20261223_000329_924d2c",
-    "checksum": "924d2c8457124797",
+    "as_of": "2026-12-23T23:54:40.832627+00:00",
+    "snapshot_id": "snap_20261223_235441_d08694",
+    "checksum": "d08694fe4ee1250f",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
@@ -16794,7 +16797,7 @@
     "id": "fix_2026-12-23_a100",
     "date": "2026-12-23",
     "family": "A100",
-    "settled_at": "2026-12-23T00:03:25.903745+00:00",
+    "settled_at": "2026-12-23T23:54:40.793469+00:00",
     "neocloud": 2.19,
     "neocloud_n": 5,
     "neocloud_providers": [
@@ -16811,9 +16814,9 @@
       "obs_runpod_a100_sxm_1x_community",
       "obs_lambda_a100_sxm_hgx_8x_8x_a100_sxm4_80gb"
     ],
-    "as_of": "2026-12-23T00:03:25.946775+00:00",
-    "snapshot_id": "snap_20261223_000329_924d2c",
-    "checksum": "924d2c8457124797",
+    "as_of": "2026-12-23T23:54:40.827717+00:00",
+    "snapshot_id": "snap_20261223_235441_d08694",
+    "checksum": "d08694fe4ee1250f",
     "verified": true,
     "constituent_ids": {
       "neocloud": [
